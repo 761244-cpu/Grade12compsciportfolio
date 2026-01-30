@@ -1,4 +1,4 @@
-# Hi, I'm <Akshay>
+# Hi, I'm Akshay
 Welcome to my ICS4U portfolio. I’ll use this site to post my work and reflections.
 
 ## Highlights
